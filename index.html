@@ -1,0 +1,184 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>مايكرو أكاديمي</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tahoma,Arial,sans-serif;background:#f0fdfa;color:#0b2a6f;line-height:1.9}
+header{background:linear-gradient(90deg,#0b2a6f,#1d4ed8);padding:14px;text-align:center;position:sticky;top:0;z-index:5}
+header h1{color:#5eead4;font-size:28px}
+nav a{color:#fff;margin:0 8px;font-size:15px;cursor:pointer;display:inline-block}
+nav a:hover{color:#5eead4}
+.bar{background:#14b8a6;color:#fff;padding:6px;font-size:14px}
+.page{display:none;max-width:950px;margin:22px auto;padding:22px}
+h2{color:#1d4ed8;margin-bottom:14px;border-bottom:4px solid #14b8a6;display:inline-block}
+.hero{background:linear-gradient(135deg,#0b2a6f,#14b8a6);color:#fff;padding:45px 20px;border-radius:18px;text-align:center}
+.hero h3{color:#fff;font-size:26px}
+.hero button{margin-top:15px;background:#fff;color:#0b2a6f}
+.stats,.grid{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0}
+.box{flex:1;min-width:200px;background:#fff;border-radius:16px;padding:18px;text-align:center;box-shadow:0 4px 18px rgba(29,78,216,.15)}
+.box b{display:block;font-size:30px;color:#14b8a6}
+.box:hover{transform:translateY(-5px)}
+.tag{background:#5eead4;color:#0b2a6f;padding:2px 12px;border-radius:20px;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+th{background:#1d4ed8;color:#fff}
+th,td{padding:10px;border:1px solid #ccfbf1;text-align:center}
+input,select,textarea{width:100%;padding:10px;margin:8px 0;border:2px solid #99f6e4;border-radius:10px;font-family:inherit}
+button{background:#1d4ed8;color:#fff;border:0;padding:12px 30px;border-radius:25px;font-size:16px;cursor:pointer;font-family:inherit}
+button:hover{background:#14b8a6}
+details{background:#fff;margin:10px 0;padding:12px;border-radius:12px;border-right:5px solid #14b8a6}
+summary{cursor:pointer;font-weight:bold}
+#res{margin-top:15px;font-size:20px;color:#14b8a6;font-weight:bold}
+footer{text-align:center;padding:18px;color:#1d4ed8}
+</style>
+</head>
+<body>
+<div class="bar"><marquee direction="right">🎉 خصم 20% على التسجيل بكود MICRO20 | التسجيل مفتوح للدفعة الجديدة | أول حصة تجريبية مجاناً 🎁</marquee></div>
+<header>
+<h1>💻 مايكرو أكاديمي</h1>
+<nav>
+<a onclick="show('home')">الرئيسية</a>
+<a onclick="show('courses')">الكورسات</a>
+<a onclick="show('quiz')">اختبار</a>
+<a onclick="show('projects')">المشاريع</a>
+<a onclick="show('reviews')">الآراء</a>
+<a onclick="show('schedule')">المواعيد</a>
+<a onclick="show('register')">التسجيل</a>
+<a onclick="show('blog')">نصائح</a>
+<a onclick="show('contact')">تواصل</a>
+</nav>
+</header>
+<div class="page" id="home">
+<div class="hero"><h3>علّم طفلك يبرمج ويبدع</h3><p>مايكرو أكاديمي بتعلم الأطفال من 6 لـ 15 سنة البرمجة بطريقة ممتعة وبسيطة</p><button onclick="show('register')">سجل دلوقتي</button></div>
+<div class="stats">
+<div class="box"><b class="n" data-t="1200">0</b>طالب</div>
+<div class="box"><b class="n" data-t="25">0</b>مدرب</div>
+<div class="box"><b class="n" data-t="8">0</b>كورسات</div>
+</div>
+<h2>ليه مايكرو أكاديمي؟</h2>
+<div class="grid">
+<div class="box">🎮<br>تعلم باللعب</div>
+<div class="box">👩‍🏫<br>مدربين متخصصين</div>
+<div class="box">🏆<br>شهادات معتمدة</div>
+<div class="box">👨‍👩‍👧<br>تقارير للأهل</div>
+</div>
+</div>
+
+<div class="page" id="courses">
+<h2>الكورسات</h2>
+<div class="grid">
+<div class="box"><h3>🧩 سكراتش</h3><span class="tag">6-9 سنين</span><p>ألعاب وقصص بالبلوكات</p><p>300 ج/شهر</p></div>
+<div class="box"><h3>🌐 تصميم المواقع</h3><span class="tag">10-15 سنة</span><p>HTML و CSS</p><p>400 ج/شهر</p></div>
+<div class="box"><h3>🐍 بايثون</h3><span class="tag">11-15 سنة</span><p>أساسيات البرمجة</p><p>450 ج/شهر</p></div>
+<div class="box"><h3>🤖 روبوتات</h3><span class="tag">8-14 سنة</span><p>بناء وبرمجة روبوت</p><p>500 ج/شهر</p></div>
+</div>
+</div>
+
+<div class="page" id="quiz">
+<h2>اختبار الكورس المناسب</h2>
+<p>جاوب على 3 أسئلة بسيطة ونقولك الكورس الأنسب لطفلك</p>
+<select id="q1"><option value="1">السن: 6 - 9</option><option value="2">السن: 10 - 12</option><option value="3">السن: 13 - 15</option></select>
+<select id="q2"><option value="1">بيحب الألعاب والقصص</option><option value="2">بيحب الرسم والتصميم</option><option value="3">بيحب حل الألغاز والمنطق</option></select>
+<select id="q3"><option value="1">مفيش خبرة</option><option value="2">خبرة بسيطة</option><option value="3">خبرة كويسة</option></select>
+<button onclick="quiz()">اعرف النتيجة</button>
+<div id="res"></div>
+</div>
+<div class="page" id="projects">
+<h2>معرض مشاريع الطلاب</h2>
+<div class="grid">
+<div class="box">🎮<h3>لعبة الفضاء</h3><p>من تصميم يوسف، 9 سنين</p></div>
+<div class="box">🌐<h3>موقع مدرستي</h3><p>من تصميم مريم، 12 سنة</p></div>
+<div class="box">🤖<h3>روبوت يتحرك</h3><p>من تصميم عمر، 13 سنة</p></div>
+<div class="box">🎨<h3>قصة تفاعلية</h3><p>من تصميم لينا، 8 سنين</p></div>
+</div>
+</div>
+
+<div class="page" id="reviews">
+<h2>آراء أولياء الأمور</h2>
+<div class="grid">
+<div class="box">⭐⭐⭐⭐⭐<p>ابني بقى بيعمل ألعاب بنفسه، شكراً للمدربين!</p><b style="font-size:16px">أم يوسف</b></div>
+<div class="box">⭐⭐⭐⭐⭐<p>الشرح بسيط والتقارير بتوصلني كل أسبوع.</p><b style="font-size:16px">أبو مريم</b></div>
+<div class="box">⭐⭐⭐⭐<p>بنتي حبت البرمجة جداً من أول حصة.</p><b style="font-size:16px">أم لينا</b></div>
+</div>
+</div>
+
+<div class="page" id="schedule">
+<h2>جدول المواعيد</h2>
+<table>
+<tr><th>الكورس</th><th>الأيام</th><th>الساعة</th></tr>
+<tr><td>سكراتش</td><td>السبت والثلاثاء</td><td>4 م</td></tr>
+<tr><td>تصميم المواقع</td><td>الأحد والأربعاء</td><td>5 م</td></tr>
+<tr><td>بايثون</td><td>الاثنين والخميس</td><td>6 م</td></tr>
+<tr><td>روبوتات</td><td>الجمعة</td><td>11 ص</td></tr>
+</table>
+</div>
+
+<div class="page" id="register">
+<h2>التسجيل</h2>
+<form onsubmit="event.preventDefault();reg();">
+<input id="nm" type="text" placeholder="اسم الطفل" required>
+<input type="number" min="6" max="15" placeholder="السن" required>
+<input type="tel" placeholder="موبايل ولي الأمر" required>
+<select id="c">
+<option value="300">سكراتش</option>
+<option value="400">تصميم المواقع</option>
+<option value="450">بايثون</option>
+<option value="500">روبوتات</option>
+</select>
+<input id="cd" type="text" placeholder="كود الخصم (اختياري)">
+<button type="submit">تأكيد التسجيل</button>
+</form>
+</div>
+<div class="page" id="blog">
+<h2>نصائح للأهل</h2>
+<details><summary>إزاي أخلي طفلي يحب البرمجة؟</summary><p>ابدأ بألعاب بسيطة وخليه يعمل لعبته بنفسه، والتشجيع أهم من التصحيح.</p></details>
+<details><summary>كام ساعة قدام الشاشة مناسبة؟</summary><p>ساعة لساعتين يومياً مع فترات راحة، ومتابعة من الأهل.</p></details>
+<details><summary>أنسب سن لبداية البرمجة؟</summary><p>من 6 سنين بلغة سكراتش المبنية على البلوكات.</p></details>
+</div>
+
+<div class="page" id="contact">
+<h2>تواصل معنا</h2>
+<p>📍 العنوان: دمنهور، البحيرة</p>
+<p>📞 الموبايل: 01000000000</p>
+<p>🕒 مواعيد العمل: من السبت للخميس، 10 صباحاً لـ 8 مساءً</p>
+<form onsubmit="event.preventDefault();alert('وصلتنا رسالتك، شكراً ليكي 💙');">
+<input type="text" placeholder="الاسم" required>
+<textarea rows="4" placeholder="شكاوى أو مقترحات" required></textarea>
+<button type="submit">إرسال</button>
+</form>
+</div>
+
+<footer>© 2026 مايكرو أكاديمي</footer>
+
+<script>
+function show(id){
+document.querySelectorAll('.page').forEach(function(p){p.style.display='none';});
+document.getElementById(id).style.display='block';
+window.scrollTo(0,0);
+}
+function quiz(){
+var s=+document.getElementById('q1').value+ +document.getElementById('q2').value+ +document.getElementById('q3').value;
+var r=s<=4?'سكراتش 🧩':s<=6?'تصميم المواقع 🌐':s==7?'بايثون 🐍':'روبوتات 🤖';
+document.getElementById('res').textContent='الكورس المناسب: '+r;
+}
+function reg(){
+var s=document.getElementById('c');
+var p=+s.value;
+var code=document.getElementById('cd').value.trim().toUpperCase();
+var msg='';
+if(code=='MICRO20'){p=p*0.8;msg=' (تم تطبيق خصم 20%)';}
+alert('تم تسجيل '+document.getElementById('nm').value+' في كورس '+s.options[s.selectedIndex].text+'. المبلغ: '+p+' جنيه شهرياً'+msg);
+}
+document.querySelectorAll('.n').forEach(function(el){
+var t=+el.dataset.t,c=0;
+var i=setInterval(function(){c+=Math.ceil(t/40);if(c>=t){c=t;clearInterval(i);}el.textContent=c;},40);
+});
+show('home');
+</script>
+</body>
+</html>
