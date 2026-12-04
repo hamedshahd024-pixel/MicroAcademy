@@ -1,4 +1,4 @@
-
+الجزء 1 من 3:
 
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -49,10 +49,12 @@ footer{text-align:center;padding:18px;color:#1d4ed8}
 <a onclick="show('reviews')">الآراء</a>
 <a onclick="show('schedule')">المواعيد</a>
 <a onclick="show('register')">التسجيل</a>
+<a onclick="show('students')">الطلاب المسجلين</a>
 <a onclick="show('blog')">نصائح</a>
 <a onclick="show('contact')">تواصل</a>
 </nav>
 </header>
+
 <div class="page" id="home">
 <div class="hero"><h3>علّم طفلك يبرمج ويبدع</h3><p>مايكرو أكاديمي بتعلم الأطفال من 6 لـ 15 سنة البرمجة بطريقة ممتعة وبسيطة</p><button onclick="show('register')">سجل دلوقتي</button></div>
 <div class="stats">
@@ -72,6 +74,8 @@ footer{text-align:center;padding:18px;color:#1d4ed8}
 <div class="page" id="courses">
 <h2>الكورسات</h2>
 <div class="grid">
+  الجزء 2 من 3:
+
 <div class="box"><h3>🧩 سكراتش</h3><span class="tag">6-9 سنين</span><p>ألعاب وقصص بالبلوكات</p><p>300 ج/شهر</p></div>
 <div class="box"><h3>🌐 تصميم المواقع</h3><span class="tag">10-15 سنة</span><p>HTML و CSS</p><p>400 ج/شهر</p></div>
 <div class="box"><h3>🐍 بايثون</h3><span class="tag">11-15 سنة</span><p>أساسيات البرمجة</p><p>450 ج/شهر</p></div>
@@ -88,6 +92,7 @@ footer{text-align:center;padding:18px;color:#1d4ed8}
 <button onclick="quiz()">اعرف النتيجة</button>
 <div id="res"></div>
 </div>
+
 <div class="page" id="projects">
 <h2>معرض مشاريع الطلاب</h2>
 <div class="grid">
@@ -134,6 +139,15 @@ footer{text-align:center;padding:18px;color:#1d4ed8}
 <button type="submit">تأكيد التسجيل</button>
 </form>
 </div>
+
+<div class="page" id="students">
+<h2>الطلاب المسجلين</h2>
+<table>
+<thead><tr><th>#</th><th>اسم الطالب</th><th>الكورس</th></tr></thead>
+<tbody id="sl"></tbody>
+</table>
+</div>
+
 <div class="page" id="blog">
 <h2>نصائح للأهل</h2>
 <details><summary>إزاي أخلي طفلي يحب البرمجة؟</summary><p>ابدأ بألعاب بسيطة وخليه يعمل لعبته بنفسه، والتشجيع أهم من التصحيح.</p></details>
@@ -144,6 +158,8 @@ footer{text-align:center;padding:18px;color:#1d4ed8}
 <div class="page" id="contact">
 <h2>تواصل معنا</h2>
 <p>📍 العنوان: دمنهور، البحيرة</p>
+الجزء 3 من 3:
+
 <p>📞 الموبايل: 01000000000</p>
 <p>🕒 مواعيد العمل: من السبت للخميس، 10 صباحاً لـ 8 مساءً</p>
 <form onsubmit="event.preventDefault();alert('وصلتنا رسالتك، شكراً ليكي 💙');">
@@ -172,12 +188,24 @@ var p=+s.value;
 var code=document.getElementById('cd').value.trim().toUpperCase();
 var msg='';
 if(code=='MICRO20'){p=p*0.8;msg=' (تم تطبيق خصم 20%)';}
+var L=JSON.parse(localStorage.getItem('stu')||'[]');
+L.push({n:document.getElementById('nm').value,c:s.options[s.selectedIndex].text});
+localStorage.setItem('stu',JSON.stringify(L));
+render();
 alert('تم تسجيل '+document.getElementById('nm').value+' في كورس '+s.options[s.selectedIndex].text+'. المبلغ: '+p+' جنيه شهرياً'+msg);
 }
 document.querySelectorAll('.n').forEach(function(el){
 var t=+el.dataset.t,c=0;
 var i=setInterval(function(){c+=Math.ceil(t/40);if(c>=t){c=t;clearInterval(i);}el.textContent=c;},40);
 });
+function render(){
+var L=JSON.parse(localStorage.getItem('stu')||'[]');
+var h='';
+L.forEach(function(x,i){h+='<tr><td>'+(i+1)+'</td><td>'+x.n+'</td><td>'+x.c+'</td></tr>';});
+if(!h){h='<tr><td colspan="3">لسه مفيش طلاب مسجلين</td></tr>';}
+document.getElementById('sl').innerHTML=h;
+}
+render();
 show('home');
 </script>
 </body>
